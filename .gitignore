@@ -1,0 +1,6 @@
+data/*.sqlite3
+data/*.backup*
+*.bak
+*.backup*
+*.log
+ECHO_STATUS_*.log
